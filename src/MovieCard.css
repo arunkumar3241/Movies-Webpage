@@ -1,0 +1,29 @@
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin: 30px auto;   /* slider keela varradhuku */
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card-title {
+  font-size: 20px;
+  margin: 10px 0 5px;
+}
+
+.card-rating {
+  font-size: 14px;
+  font-weight: bold;
+  color: #e50914;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #444;
+}
