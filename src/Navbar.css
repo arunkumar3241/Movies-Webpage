@@ -1,53 +1,109 @@
-/* remove page gaps & set default font */
-body {
-  margin: 0;
-  padding: 0;
-  font-family: Arial, sans-serif;
-  background: #e5e5e5;
-}
-
-/* NAVBAR - FULL WIDTH */
+/* NAVBAR WRAPPER */
 .navbar {
-  width: 100%;
-  background: #111;
-  color: #fff;
-  padding: 18px 60px;
+  height: 75px;
+  padding: 0 80px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  box-sizing: border-box;
-  margin: 0;
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
 }
 
 /* LOGO */
 .logo {
-  font-weight: 700;
-  letter-spacing: 1px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #fff;
+  cursor: pointer;
 }
 
-/* CENTER LINKS */
+.logo span {
+  color: #e50914;
+}
+
+/* NAV LINKS */
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 40px;
+  gap: 45px;
   margin: 0;
   padding: 0;
 }
 
 .nav-links li {
   font-size: 14px;
-  color: #fff;
+  font-weight: 500;
+  color: #ddd;
   cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
 }
 
-/* RIGHT SIDE BUTTON */
-.contact-btn {
-  padding: 8px 26px;
-  border-radius: 20px;
-  border: none;
-  outline: none;
-  background: #09a9d6;
+/* GLOW UNDERLINE */
+.nav-links li::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  width: 0;
+  height: 2px;
+  background: #e50914;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+.nav-links li:hover {
   color: #fff;
-  font-size: 14px;
+}
+
+.nav-links li:hover::after {
+  width: 100%;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: transparent;
+  border: 1px solid #555;
+  color: #fff;
+  padding: 7px 22px;
+  border-radius: 25px;
+  font-size: 13px;
   cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #222;
+  border-color: #888;
+}
+
+/* SUBSCRIBE BUTTON (🔥 HERO 🔥) */
+.contact-btn {
+  background: linear-gradient(135deg, #e50914, #b20710);
+  border: none;
+  color: #fff;
+  padding: 9px 26px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(229, 9, 20, 0.6);
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(229, 9, 20, 0.9);
 }

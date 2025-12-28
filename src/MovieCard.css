@@ -1,10 +1,10 @@
 .card {
-  width: 300px;
+  width: 260px;
   background: #fff;
   border-radius: 12px;
   padding: 15px;
+  margin: 20px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-  margin: 30px auto;   /* slider keela varradhuku */
 }
 
 .card-img {
@@ -13,7 +13,7 @@
 }
 
 .card-title {
-  font-size: 20px;
+  font-size: 18px;
   margin: 10px 0 5px;
 }
 
@@ -24,6 +24,6 @@
 }
 
 .card-desc {
-  font-size: 14px;
+  font-size: 13px;
   color: #444;
 }

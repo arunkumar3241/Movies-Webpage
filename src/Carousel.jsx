@@ -9,11 +9,11 @@ import pic5 from "./assets/img5.jpg";
 
 function Carousel() {
   const slides = [
-    { img: pic1 },
-    { img: pic2, title: "Solo Levelling" },
-    { img: pic3, title: "Demon Slayer" },
-    { img: pic4, title: "Death Note" },
-    { img: pic5, title: "One Punch Man" },
+    { img: pic1, title: "Superman"  },
+    { img: pic2, title: "Avatar" },
+    { img: pic3, title: "Fantastic Four" },
+    { img: pic4, title: "The Boys" },
+    { img: pic5, title: "IT" },
   ];
 
   const [index, setIndex] = useState(0);

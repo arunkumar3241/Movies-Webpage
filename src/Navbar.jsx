@@ -1,28 +1,25 @@
-import React from "react";
 import "./Navbar.css";
 
 function Navbar() {
   return (
-    <div className="navbar">
-      
-     
-      <div className="logo">
-        LOGOBAKERY
-      </div>
+    <nav className="navbar">
+      {/* LEFT */}
+      <div className="logo">LAST<span>MOVIES</span></div>
 
-      
+      {/* CENTER */}
       <ul className="nav-links">
-        <li>Services</li>
-        <li>Projects</li>
+        <li>Home</li>
+        <li>Movies</li>
+        <li>Trending</li>
         <li>About</li>
       </ul>
 
-      
-      <button className="contact-btn">
-        Contact
-      </button>
-
-    </div>
+      {/* RIGHT */}
+      <div className="nav-right">
+        <button className="login-btn">Login</button>
+        <button className="contact-btn">Subscribe</button>
+      </div>
+    </nav>
   );
 }
 

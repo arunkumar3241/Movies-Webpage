@@ -1,22 +1,24 @@
-import React from "react";
+import { useNavigate } from "react-router-dom";
 import "./MovieCard.css";
-import movieImg from "./assets/Avengers.jpg";
 
-function MovieCard() {
+function MovieCard({ movie }) {
+  const navigate = useNavigate();
+
   return (
-    <div className="card">
-      <img src={movieImg} alt="Movie Poster" className="card-img" />
+    <div
+      className="card"
+      onClick={() => navigate(`/movie/${movie.id}`)}
+      style={{ cursor: "pointer" }}
+    >
+      <img
+        className="card-img"
+        src={movie.poster || "https://via.placeholder.com/300x450"}
+        alt={movie.title}
+      />
 
-      <h3 className="card-title">Avengers Endgame</h3>
-
-      <p className="card-rating">⭐ 8.7 / 10</p>
-
-      <p className="card-desc">
-        Avengers: Endgame is the epic conclusion to Marvel's Infinity Saga, where the surviving Avengers, shattered after Thanos' snap wiped out half the universe, reunite to undo his devastating actions, embarking on a risky time heist to gather the Infinity Stones and bring everyone back, culminating in a massive battle and ultimate sacrifices for friendship, teamwork, and restoring reality.
-      </p>
+      <h3 className="card-title">{movie.title}</h3>
+      <p className="card-rating">⭐ {movie.imdbRating}</p>
     </div>
-    
-    
   );
 }
 
