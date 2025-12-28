@@ -4,6 +4,9 @@ import "./MovieCard.css";
 function MovieCard({ movie }) {
   const navigate = useNavigate();
 
+  // poster value illena skip
+  if (!movie.poster || movie.poster.trim() === "") return null;
+
   return (
     <div
       className="card"
@@ -12,12 +15,19 @@ function MovieCard({ movie }) {
     >
       <img
         className="card-img"
-        src={movie.poster || "https://via.placeholder.com/300x450"}
+        src={movie.poster}
         alt={movie.title}
+        onError={(e) => {
+          // 👇 image load fail aana card-a hide pannum
+          e.target.closest(".card").style.display = "none";
+        }}
       />
 
       <h3 className="card-title">{movie.title}</h3>
-      <p className="card-rating">⭐ {movie.imdbRating}</p>
+
+      {movie.imdbRating && (
+        <p className="card-rating">⭐ {movie.imdbRating}</p>
+      )}
     </div>
   );
 }
